@@ -47,4 +47,4 @@ Testy obejmowały wybrane kluczowe funkcjonalności platformy MT5:
 
 ## Autor
 
-Imię i nazwisko — student III roku informatyki, kierunek QA/testowanie oprogramowania.
+Bartłomiej Kieżun — student III roku informatyki, kierunek Inżynieria Aplikacji mobilnych 
